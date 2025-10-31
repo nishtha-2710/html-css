@@ -1,4 +1,5 @@
-<!DOCTYPE html>
+
+ <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -80,24 +81,28 @@
     <section id="contact">
         <h3>Contact Me</h3>
 <div class="contact-container">
-        <form>
-<div class="form row">
-<label for="name">Name:</label>
-<input id="name" type="text" placeholder="Enter your name">
-</div>
-<br>
+    
+        <table>
+            <form>
+                <tr>
+                    <td> <label for="Name">Name:</label>/</td>
+                    <td><input type="text" placeholder="Enter your name"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="Email">Email:</label></td>
+                        <td><input type="email" placeholder="Enter your email"></td>
+                
+                    </tr>
+                    <tr>
+                        <td><label for="Message">Message:</label></td>
+                        <td><textarea name="text" placeholder="Enter your message"></textarea></td>
+                    </tr>
+            </form>
 
-<div class="form row">
-    <label for="email">Email:</label>
-    <input id="email" type="email" placeholder="Enter your email">
-</div>
-<br>
 
-<div class="form row">
-    <label for="message">Message:</label>
-    <textarea id="message" placeholder="Write your message"></textarea>
-</div>
-<br>
+
+
+        </table>
 <div class="form-actions">
     <button type="submit">Send</button>
 </div>
@@ -110,3 +115,13 @@
 </form>  
 </body>
 </html>
+
+<button class="back-to-top" onclick="window.scrollTo({ top:0, behaviour:'smooth'})">Back to top</button>
+</div>
+</section>
+
+</form>  
+</body>
+</html>   
+    
+
